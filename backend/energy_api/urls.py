@@ -10,6 +10,7 @@ from .views import (
 
     register_user,
     login_user,
+    get_username_by_email,
 
     forgot_password_request,
     verify_otp,
